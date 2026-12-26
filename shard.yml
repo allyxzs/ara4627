@@ -1,0 +1,10 @@
+name: ara4627
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Woodworking Chronicler — maker woodworking chronicler with timeline, milestones, notes and retrospective (ARA 4627, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4627:
+    main: src/main.cr
